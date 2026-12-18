@@ -1,0 +1,33 @@
+{
+  "suite": "main_test900",
+  "split_dir": "data/goodreads",
+  "partition": "test",
+  "limit": null,
+  "k_values": [
+    5,
+    10
+  ],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "gold-spec__greedy-repair",
+      "agent": "greedy_repair",
+      "track": "B"
+    },
+    {
+      "name": "gold-spec__verifier-search12",
+      "agent": "verifier_search12",
+      "track": "B"
+    },
+    {
+      "name": "gold-spec__verifier-search100",
+      "agent": "verifier_search100",
+      "track": "B"
+    },
+    {
+      "name": "gold-spec__verifier-search500",
+      "agent": "verifier_search500",
+      "track": "B"
+    }
+  ]
+}

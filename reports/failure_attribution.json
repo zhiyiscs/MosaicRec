@@ -1,0 +1,302 @@
+[
+  {
+    "model": "GPT-4o-mini",
+    "tasks": 900,
+    "csr": 0.2577777777777778,
+    "failure_rate": 0.7422222222222222,
+    "grounding_attributed_failure": 0.5388888888888889,
+    "grounding_attributed_failure_95_ci": [
+      0.5066666666666667,
+      0.5711111111111111
+    ],
+    "construction_attributed_failure": 0.20333333333333334,
+    "construction_attributed_failure_95_ci": [
+      0.17777777777777778,
+      0.2311111111111111
+    ],
+    "construction_minus_grounding": -0.33555555555555555,
+    "construction_minus_grounding_95_ci": [
+      -0.38666666666666666,
+      -0.2833333333333333
+    ],
+    "unsound_rate": 0.6622222222222223,
+    "num_sound": 304,
+    "fail_given_sound": 0.6019736842105263,
+    "fail_given_sound_95_ci": [
+      0.5460526315789473,
+      0.6578947368421053
+    ],
+    "fail_given_unsound": 0.8137583892617449,
+    "domain": "goodreads"
+  },
+  {
+    "model": "GPT-4o",
+    "tasks": 900,
+    "csr": 0.4288888888888889,
+    "failure_rate": 0.5711111111111111,
+    "grounding_attributed_failure": 0.2788888888888889,
+    "grounding_attributed_failure_95_ci": [
+      0.25,
+      0.3088888888888889
+    ],
+    "construction_attributed_failure": 0.2922222222222222,
+    "construction_attributed_failure_95_ci": [
+      0.2633333333333333,
+      0.3233333333333333
+    ],
+    "construction_minus_grounding": 0.013333333333333334,
+    "construction_minus_grounding_95_ci": [
+      -0.03666666666666667,
+      0.06333333333333334
+    ],
+    "unsound_rate": 0.34444444444444444,
+    "num_sound": 590,
+    "fail_given_sound": 0.4457627118644068,
+    "fail_given_sound_95_ci": [
+      0.40508474576271186,
+      0.4864406779661017
+    ],
+    "fail_given_unsound": 0.8096774193548387,
+    "domain": "goodreads"
+  },
+  {
+    "model": "GPT-5.6-sol",
+    "tasks": 900,
+    "csr": 0.8744444444444445,
+    "failure_rate": 0.12555555555555556,
+    "grounding_attributed_failure": 0.12555555555555556,
+    "grounding_attributed_failure_95_ci": [
+      0.10444444444444445,
+      0.14777777777777779
+    ],
+    "construction_attributed_failure": 0.0,
+    "construction_attributed_failure_95_ci": [
+      0.0,
+      0.0
+    ],
+    "construction_minus_grounding": -0.12555555555555556,
+    "construction_minus_grounding_95_ci": [
+      -0.14777777777777779,
+      -0.10444444444444445
+    ],
+    "unsound_rate": 0.22333333333333333,
+    "num_sound": 699,
+    "fail_given_sound": 0.0,
+    "fail_given_sound_95_ci": [
+      0.0,
+      0.0
+    ],
+    "fail_given_unsound": 0.5621890547263682,
+    "domain": "goodreads"
+  },
+  {
+    "model": "Qwen3-32B",
+    "tasks": 900,
+    "csr": 0.5033333333333334,
+    "failure_rate": 0.49666666666666665,
+    "grounding_attributed_failure": 0.32222222222222224,
+    "grounding_attributed_failure_95_ci": [
+      0.2922222222222222,
+      0.3522222222222222
+    ],
+    "construction_attributed_failure": 0.17444444444444446,
+    "construction_attributed_failure_95_ci": [
+      0.15,
+      0.2
+    ],
+    "construction_minus_grounding": -0.14777777777777779,
+    "construction_minus_grounding_95_ci": [
+      -0.1922222222222222,
+      -0.10333333333333333
+    ],
+    "unsound_rate": 0.4066666666666667,
+    "num_sound": 534,
+    "fail_given_sound": 0.2940074906367041,
+    "fail_given_sound_95_ci": [
+      0.2565543071161049,
+      0.3333333333333333
+    ],
+    "fail_given_unsound": 0.7923497267759563,
+    "domain": "goodreads"
+  },
+  {
+    "model": "Gemma 4 31B",
+    "tasks": 900,
+    "csr": 0.7922222222222222,
+    "failure_rate": 0.20777777777777778,
+    "grounding_attributed_failure": 0.2,
+    "grounding_attributed_failure_95_ci": [
+      0.17444444444444446,
+      0.22555555555555556
+    ],
+    "construction_attributed_failure": 0.0077777777777777776,
+    "construction_attributed_failure_95_ci": [
+      0.0022222222222222222,
+      0.014444444444444444
+    ],
+    "construction_minus_grounding": -0.1922222222222222,
+    "construction_minus_grounding_95_ci": [
+      -0.21888888888888888,
+      -0.16555555555555557
+    ],
+    "unsound_rate": 0.2911111111111111,
+    "num_sound": 638,
+    "fail_given_sound": 0.0109717868338558,
+    "fail_given_sound_95_ci": [
+      0.003134796238244514,
+      0.02037617554858934
+    ],
+    "fail_given_unsound": 0.6870229007633588,
+    "domain": "goodreads"
+  },
+  {
+    "model": "GPT-4o-mini",
+    "tasks": 900,
+    "csr": 0.27222222222222225,
+    "failure_rate": 0.7277777777777777,
+    "grounding_attributed_failure": 0.4777777777777778,
+    "grounding_attributed_failure_95_ci": [
+      0.4444444444444444,
+      0.51
+    ],
+    "construction_attributed_failure": 0.25,
+    "construction_attributed_failure_95_ci": [
+      0.2222222222222222,
+      0.2788888888888889
+    ],
+    "construction_minus_grounding": -0.22777777777777777,
+    "construction_minus_grounding_95_ci": [
+      -0.2811111111111111,
+      -0.17333333333333334
+    ],
+    "unsound_rate": 0.5855555555555556,
+    "num_sound": 373,
+    "fail_given_sound": 0.6032171581769437,
+    "fail_given_sound_95_ci": [
+      0.5522788203753352,
+      0.6514745308310992
+    ],
+    "fail_given_unsound": 0.8159392789373814,
+    "domain": "amazon"
+  },
+  {
+    "model": "GPT-4o",
+    "tasks": 900,
+    "csr": 0.5233333333333333,
+    "failure_rate": 0.4766666666666667,
+    "grounding_attributed_failure": 0.20555555555555555,
+    "grounding_attributed_failure_95_ci": [
+      0.18,
+      0.2311111111111111
+    ],
+    "construction_attributed_failure": 0.27111111111111114,
+    "construction_attributed_failure_95_ci": [
+      0.24222222222222223,
+      0.3
+    ],
+    "construction_minus_grounding": 0.06555555555555556,
+    "construction_minus_grounding_95_ci": [
+      0.021111111111111112,
+      0.11
+    ],
+    "unsound_rate": 0.28888888888888886,
+    "num_sound": 640,
+    "fail_given_sound": 0.38125,
+    "fail_given_sound_95_ci": [
+      0.3421875,
+      0.41875
+    ],
+    "fail_given_unsound": 0.7115384615384616,
+    "domain": "amazon"
+  },
+  {
+    "model": "GPT-5.6-sol",
+    "tasks": 900,
+    "csr": 0.8888888888888888,
+    "failure_rate": 0.1111111111111111,
+    "grounding_attributed_failure": 0.1111111111111111,
+    "grounding_attributed_failure_95_ci": [
+      0.09111111111111111,
+      0.1322222222222222
+    ],
+    "construction_attributed_failure": 0.0,
+    "construction_attributed_failure_95_ci": [
+      0.0,
+      0.0
+    ],
+    "construction_minus_grounding": -0.1111111111111111,
+    "construction_minus_grounding_95_ci": [
+      -0.1322222222222222,
+      -0.09111111111111111
+    ],
+    "unsound_rate": 0.1922222222222222,
+    "num_sound": 727,
+    "fail_given_sound": 0.0,
+    "fail_given_sound_95_ci": [
+      0.0,
+      0.0
+    ],
+    "fail_given_unsound": 0.5780346820809249,
+    "domain": "amazon"
+  },
+  {
+    "model": "Qwen3-32B",
+    "tasks": 900,
+    "csr": 0.5377777777777778,
+    "failure_rate": 0.4622222222222222,
+    "grounding_attributed_failure": 0.2777777777777778,
+    "grounding_attributed_failure_95_ci": [
+      0.24888888888888888,
+      0.30777777777777776
+    ],
+    "construction_attributed_failure": 0.18444444444444444,
+    "construction_attributed_failure_95_ci": [
+      0.15888888888888889,
+      0.21
+    ],
+    "construction_minus_grounding": -0.09333333333333334,
+    "construction_minus_grounding_95_ci": [
+      -0.13666666666666666,
+      -0.04888888888888889
+    ],
+    "unsound_rate": 0.3511111111111111,
+    "num_sound": 584,
+    "fail_given_sound": 0.2842465753424658,
+    "fail_given_sound_95_ci": [
+      0.2482876712328767,
+      0.3202054794520548
+    ],
+    "fail_given_unsound": 0.7911392405063291,
+    "domain": "amazon"
+  },
+  {
+    "model": "Gemma 4 31B",
+    "tasks": 900,
+    "csr": 0.8644444444444445,
+    "failure_rate": 0.13555555555555557,
+    "grounding_attributed_failure": 0.13555555555555557,
+    "grounding_attributed_failure_95_ci": [
+      0.11333333333333333,
+      0.15777777777777777
+    ],
+    "construction_attributed_failure": 0.0,
+    "construction_attributed_failure_95_ci": [
+      0.0,
+      0.0
+    ],
+    "construction_minus_grounding": -0.13555555555555557,
+    "construction_minus_grounding_95_ci": [
+      -0.15777777777777777,
+      -0.11333333333333333
+    ],
+    "unsound_rate": 0.22111111111111112,
+    "num_sound": 701,
+    "fail_given_sound": 0.0,
+    "fail_given_sound_95_ci": [
+      0.0,
+      0.0
+    ],
+    "fail_given_unsound": 0.6130653266331658,
+    "domain": "amazon"
+  }
+]

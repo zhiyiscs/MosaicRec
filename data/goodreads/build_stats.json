@@ -1,0 +1,72 @@
+{
+  "written_tasks": 1000,
+  "users_seen": 49682,
+  "elapsed_sec": 133.1,
+  "constraint_family_counts": {
+    "preference": 1000,
+    "count": 1000,
+    "temporal": 1000,
+    "keyword": 582,
+    "cross_source": 644,
+    "diversity": 384,
+    "long_tail": 687,
+    "interest": 327
+  },
+  "query_mode_counts": {
+    "count:stated_exact": 664,
+    "count:stated_fuzzy": 336,
+    "cross_source:inferred": 275,
+    "cross_source:stated_exact": 369,
+    "diversity:stated_exact": 384,
+    "interest:stated_exact": 327,
+    "keyword:stated_exact": 582,
+    "long_tail:stated_exact": 687,
+    "preference:inferred": 308,
+    "preference:stated_exact": 692,
+    "temporal:stated_exact": 619,
+    "temporal:stated_fuzzy": 381
+  },
+  "positive_set_size_distribution": {
+    "3": 411,
+    "4": 199,
+    "5": 102,
+    "6": 97,
+    "7": 81,
+    "8": 110
+  },
+  "candidate_bucket_counts": {
+    "exact_one_violation": 17644,
+    "multi_violation": 27506,
+    "valid_distractor": 10282
+  },
+  "mean_set_blind_failure_rate": 0.6993,
+  "build_version": 2,
+  "build_fingerprint": "25febd5af78421736ca0ddc50433171bb61fa451fd3288cedf271d727d8a4b13",
+  "build_config": {
+    "build_version": 2,
+    "seed": 2026,
+    "source": "goodreads",
+    "family_scope": "core",
+    "num_tasks": 1000,
+    "min_hist": 12,
+    "max_history_size": 100,
+    "future_frac": 0.3,
+    "min_positives": 3,
+    "max_positives": 8,
+    "min_pos_stars": 4.0,
+    "pool_size": 60,
+    "set_pressure_threshold": 0.35,
+    "set_pressure_trials": 64,
+    "family_probs": {
+      "cross_source": 0.5,
+      "diversity": 0.5,
+      "explore_exploit": 0.0,
+      "long_tail": 1.0,
+      "min_new_authors": 0.3,
+      "novelty": 0.0,
+      "reawaken": 0.0
+    },
+    "long_tail_percentile": 30
+  },
+  "out_dir": "data/v2/goodreads"
+}

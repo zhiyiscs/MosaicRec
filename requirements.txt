@@ -1,0 +1,17 @@
+# MosaicRec runtime dependencies.
+#
+# The benchmark builder, constraint checker, and evaluator use only the Python
+# standard library. The extra packages below are needed for the LLM agent and
+# the test suite.
+
+# LLM tool-use agent (any OpenAI-compatible endpoint).
+openai>=1.30.0
+
+# Exact constructor-independent specification implication checks.
+ortools>=9.15.0
+
+# Test suite.
+pytest>=7.0.0
+
+# NOTE: building/running over the raw data also requires the AgentRecBench
+# package `websocietysimulator`, installed separately from ../AgentRecBench.

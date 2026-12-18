@@ -1,0 +1,273 @@
+{
+  "task_id": "mosaicrec_goodreads_567",
+  "positive_items": [
+    "11092602",
+    "32321493",
+    "35097580"
+  ],
+  "constraint_families": [
+    "preference",
+    "count",
+    "temporal",
+    "interest",
+    "long_tail"
+  ],
+  "history_size": 10,
+  "future_size": 4,
+  "history_interactions": [
+    {
+      "item_id": "548686",
+      "stars": 4,
+      "date": "Mon Jul 27 16:42:34 -0700 2009",
+      "date_added": "Mon Jul 27 16:42:34 -0700 2009"
+    },
+    {
+      "item_id": "471928",
+      "stars": 3,
+      "date": "Sun Aug 30 18:38:41 -0700 2009",
+      "date_added": "Sun Aug 30 18:38:41 -0700 2009"
+    },
+    {
+      "item_id": "297671",
+      "stars": 4,
+      "date": "Sun Aug 30 18:39:50 -0700 2009",
+      "date_added": "Sun Aug 30 18:39:50 -0700 2009"
+    },
+    {
+      "item_id": "6783930",
+      "stars": 5,
+      "date": "Mon Aug 31 07:06:36 -0700 2009",
+      "date_added": "Mon Aug 31 07:06:36 -0700 2009"
+    },
+    {
+      "item_id": "1985393",
+      "stars": 5,
+      "date": "Mon Aug 31 08:02:16 -0700 2009",
+      "date_added": "Mon Aug 31 08:02:16 -0700 2009"
+    },
+    {
+      "item_id": "60181",
+      "stars": 5,
+      "date": "Mon Aug 31 10:45:06 -0700 2009",
+      "date_added": "Mon Aug 31 10:45:06 -0700 2009"
+    },
+    {
+      "item_id": "775386",
+      "stars": 5,
+      "date": "Tue Sep 01 11:45:16 -0700 2009",
+      "date_added": "Tue Sep 01 11:45:16 -0700 2009"
+    },
+    {
+      "item_id": "519048",
+      "stars": 3,
+      "date": "Tue Sep 01 11:47:58 -0700 2009",
+      "date_added": "Tue Sep 01 11:47:58 -0700 2009"
+    },
+    {
+      "item_id": "9475",
+      "stars": 2,
+      "date": "Tue Jan 05 18:12:42 -0800 2010",
+      "date_added": "Tue Jan 05 18:12:42 -0800 2010"
+    },
+    {
+      "item_id": "33222267",
+      "stars": 4,
+      "date": "Mon Jan 23 06:19:16 -0800 2017",
+      "date_added": "Mon Jan 23 06:19:16 -0800 2017"
+    }
+  ],
+  "query_modes": {
+    "preference": "stated_exact",
+    "count": "stated_exact",
+    "temporal": "stated_fuzzy",
+    "interest": "stated_exact",
+    "long_tail": "stated_exact"
+  },
+  "pool_composition": {
+    "positive": 3,
+    "year_violator": 11,
+    "exclude_violator": 6,
+    "already_read": 5,
+    "distractor": 10,
+    "popularity": 25
+  },
+  "num_constraints": 5,
+  "task_graph": [
+    {
+      "predicate": "include_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "include_shelves",
+      "family": "interest",
+      "scope": "item_level",
+      "sources": [
+        "semantic_metadata"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_publication_year",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_items",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "user_history"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "target_size",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "context_policy"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_per_author",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_long_tail_items",
+      "family": "long_tail",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    }
+  ],
+  "required_sources": [
+    "context_policy",
+    "semantic_metadata",
+    "structured_catalog",
+    "user_history"
+  ],
+  "num_sources": 4,
+  "num_cross_source_joins": 0,
+  "num_set_level_constraints": 2,
+  "soft_preferences": [
+    "match_recent_taste"
+  ],
+  "future_items": [
+    "11092602",
+    "32321493",
+    "35097580",
+    "11946938"
+  ],
+  "future_pos_candidate_coverage": 0.75,
+  "constraint_compatible_future": 0.75,
+  "candidate_buckets": {
+    "exact_one_violation": [
+      "11416722",
+      "18958198",
+      "2953103",
+      "15754317",
+      "6506398",
+      "11395099",
+      "18490515",
+      "20518841",
+      "18120987",
+      "1832560",
+      "920607",
+      "14316046",
+      "16904827"
+    ],
+    "multi_violation": [
+      "519048",
+      "6609612",
+      "548686",
+      "8071352",
+      "8450597",
+      "18174114",
+      "1237398",
+      "877583",
+      "1632250",
+      "43722",
+      "27739687",
+      "1414617",
+      "102236",
+      "500285",
+      "752868",
+      "27777968",
+      "2977918",
+      "33267379",
+      "32731557",
+      "6185966",
+      "400636",
+      "2792024",
+      "28638480",
+      "60181",
+      "646499",
+      "23230402",
+      "26881179",
+      "862010",
+      "654207",
+      "2190138",
+      "1212187",
+      "29499",
+      "817982",
+      "257758",
+      "3293745",
+      "21848405",
+      "6783930",
+      "33222267",
+      "19494928"
+    ],
+    "valid_distractor": [
+      "17830606",
+      "8793964",
+      "23611997",
+      "15842677",
+      "10596052"
+    ]
+  },
+  "set_pressure": {
+    "trials": 64,
+    "item_valid_candidates": 8,
+    "set_blind_failure_rate": 0.5156,
+    "binding_family_rates": {
+      "count": 0.0,
+      "long_tail": 0.5156
+    }
+  },
+  "build_version": 2,
+  "build_fingerprint": "25febd5af78421736ca0ddc50433171bb61fa451fd3288cedf271d727d8a4b13"
+}

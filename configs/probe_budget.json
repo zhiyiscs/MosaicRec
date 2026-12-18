@@ -1,0 +1,33 @@
+{
+  "suite": "probe_budget",
+  "split_dir": "data/probe_budget",
+  "partition": "all",
+  "limit": null,
+  "k_values": [
+    5,
+    10
+  ],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "gold-spec__solver",
+      "agent": "solver"
+    },
+    {
+      "name": "rule-spec__solver",
+      "agent": "rule_solver"
+    },
+    {
+      "name": "gold-setblind",
+      "agent": "gold_setblind"
+    },
+    {
+      "name": "gold-spec__verifier-search12",
+      "agent": "verifier_search12"
+    },
+    {
+      "name": "gold-spec__verifier-search500",
+      "agent": "verifier_search500"
+    }
+  ]
+}

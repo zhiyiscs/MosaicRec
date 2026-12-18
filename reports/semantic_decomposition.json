@@ -1,0 +1,107 @@
+[
+  {
+    "model": "GPT-4o",
+    "tasks": 900,
+    "semantic_soundness": 0.6355555555555555,
+    "semantic_grounding_loss": 0.36444444444444446,
+    "semantic_grounding_loss_95_ci": [
+      0.3333333333333333,
+      0.39666666666666667
+    ],
+    "gold_spec_construction_csr": 0.5722222222222222,
+    "construction_loss": 0.4277777777777778,
+    "construction_loss_95_ci": [
+      0.39555555555555555,
+      0.46
+    ],
+    "construction_minus_grounding_loss": 0.06333333333333334,
+    "paired_bootstrap_95_ci": [
+      0.02,
+      0.10666666666666667
+    ]
+  },
+  {
+    "model": "GPT-4o-mini",
+    "tasks": 900,
+    "semantic_soundness": 0.32666666666666666,
+    "semantic_grounding_loss": 0.6733333333333333,
+    "semantic_grounding_loss_95_ci": [
+      0.6433333333333333,
+      0.7044444444444444
+    ],
+    "gold_spec_construction_csr": 0.38333333333333336,
+    "construction_loss": 0.6166666666666667,
+    "construction_loss_95_ci": [
+      0.5844444444444444,
+      0.6488888888888888
+    ],
+    "construction_minus_grounding_loss": -0.056666666666666664,
+    "paired_bootstrap_95_ci": [
+      -0.10111111111111111,
+      -0.013333333333333334
+    ]
+  },
+  {
+    "model": "GPT-5.6-sol",
+    "tasks": 900,
+    "semantic_soundness": 0.7811111111111111,
+    "semantic_grounding_loss": 0.2188888888888889,
+    "semantic_grounding_loss_95_ci": [
+      0.1922222222222222,
+      0.24666666666666667
+    ],
+    "gold_spec_construction_csr": 1.0,
+    "construction_loss": 0.0,
+    "construction_loss_95_ci": [
+      0.0,
+      0.0
+    ],
+    "construction_minus_grounding_loss": -0.21888888888888888,
+    "paired_bootstrap_95_ci": [
+      -0.24666666666666667,
+      -0.1922222222222222
+    ]
+  },
+  {
+    "model": "Qwen3-32B",
+    "tasks": 900,
+    "semantic_soundness": 0.6066666666666667,
+    "semantic_grounding_loss": 0.3933333333333333,
+    "semantic_grounding_loss_95_ci": [
+      0.3611111111111111,
+      0.42444444444444446
+    ],
+    "gold_spec_construction_csr": 0.6766666666666666,
+    "construction_loss": 0.32333333333333336,
+    "construction_loss_95_ci": [
+      0.2922222222222222,
+      0.35444444444444445
+    ],
+    "construction_minus_grounding_loss": -0.07,
+    "paired_bootstrap_95_ci": [
+      -0.11333333333333333,
+      -0.027777777777777776
+    ]
+  },
+  {
+    "model": "Gemma 4 31B",
+    "tasks": 900,
+    "semantic_soundness": 0.7177777777777777,
+    "semantic_grounding_loss": 0.28222222222222226,
+    "semantic_grounding_loss_95_ci": [
+      0.25333333333333335,
+      0.31222222222222223
+    ],
+    "gold_spec_construction_csr": 0.9755555555555555,
+    "construction_loss": 0.02444444444444449,
+    "construction_loss_95_ci": [
+      0.014444444444444444,
+      0.034444444444444444
+    ],
+    "construction_minus_grounding_loss": -0.2577777777777778,
+    "paired_bootstrap_95_ci": [
+      -0.28888888888888886,
+      -0.22777777777777777
+    ]
+  }
+]

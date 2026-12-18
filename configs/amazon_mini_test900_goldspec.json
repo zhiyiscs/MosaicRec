@@ -1,0 +1,24 @@
+{
+  "suite": "amazon_mini_test900",
+  "split_dir": "data/amazon",
+  "partition": "test",
+  "limit": null,
+  "k_values": [5, 10],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "gold-spec__llm",
+      "agent": "llm",
+      "track": "B",
+      "backend": "openai",
+      "model": "gpt-4o-mini-2024-07-18",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 1200,
+      "temperature": 0.0
+    }
+  ]
+}

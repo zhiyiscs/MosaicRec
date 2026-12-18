@@ -1,0 +1,58 @@
+[
+  {
+    "probe": "frozen",
+    "axis": "published difficulty",
+    "split_dir": "data/goodreads",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 40000,
+      "median": 0.411225,
+      "min": 0.0045,
+      "max": 0.6698
+    },
+    "csr_verifier_search_500": 0.84,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "frozen-products",
+    "axis": "published difficulty, second domain",
+    "split_dir": "data/amazon",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 40000,
+      "median": 0.34325,
+      "min": 0.015275,
+      "max": 0.7053
+    },
+    "csr_verifier_search_500": 0.9166666666666666,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "enlarged-search-space",
+    "axis": "pool 60->200, k up to 12",
+    "split_dir": "data/probe_hard",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 40000,
+      "median": 0.011425,
+      "min": 0.0,
+      "max": 0.249
+    },
+    "csr_verifier_search_500": 0.2833333333333333,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "competing-families",
+    "axis": "diversity and long_tail both binding on every task",
+    "split_dir": "data/probe_tension",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 40000,
+      "median": 0.005275,
+      "min": 0.0,
+      "max": 0.1093
+    },
+    "csr_verifier_search_500": 0.4666666666666667,
+    "csr_sol_gold_spec": 1.0
+  }
+]

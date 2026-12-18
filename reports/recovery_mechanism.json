@@ -1,0 +1,189 @@
+[
+ {
+  "model": "GPT-4o-mini",
+  "catalog": "Books",
+  "infeasible": 36,
+  "recovered": 0,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 0,
+  "recovered_median_proposals": null,
+  "recovered_own_family_flagged": {},
+  "infeasible_cause_predicate": {
+   "exclude_genres": 20,
+   "include_genres": 10,
+   "min_publication_year": 4,
+   "max_per_genre:middle-grade": 1,
+   "exclude_history_genres": 1
+  },
+  "unrecovered_gold_family_failed": {
+   "long_tail": 27,
+   "preference": 21,
+   "temporal": 20,
+   "cross_source": 14,
+   "keyword": 11,
+   "diversity": 5,
+   "interest": 4,
+   "count": 1
+  }
+ },
+ {
+  "model": "GPT-4o",
+  "catalog": "Books",
+  "infeasible": 109,
+  "recovered": 4,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 1,
+  "recovered_median_proposals": 3.0,
+  "recovered_own_family_flagged": {
+   "long_tail": 2,
+   "preference": 2,
+   "count": 2,
+   "interest": 1
+  },
+  "infeasible_cause_predicate": {
+   "include_genres": 49,
+   "exclude_genres": 26,
+   "exclude_read_authors": 15,
+   "min_long_tail_items": 6,
+   "exclude_shelves": 4,
+   "min_publication_year": 4,
+   "require_history_shelves": 3,
+   "keyword": 2
+  },
+  "unrecovered_gold_family_failed": {
+   "long_tail": 72,
+   "preference": 31,
+   "cross_source": 25,
+   "diversity": 24,
+   "temporal": 22,
+   "keyword": 15,
+   "count": 10,
+   "interest": 10
+  }
+ },
+ {
+  "model": "GPT-5.6-sol",
+  "catalog": "Books",
+  "infeasible": 112,
+  "recovered": 27,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 16,
+  "recovered_median_proposals": 1,
+  "recovered_own_family_flagged": {
+   "preference": 26,
+   "long_tail": 2,
+   "interest": 1,
+   "keyword": 1,
+   "diversity": 1,
+   "cross_source": 1
+  },
+  "infeasible_cause_predicate": {
+   "include_genres": 106,
+   "require_history_shelves": 4,
+   "exclude_shelves": 1,
+   "min_publication_year": 1
+  },
+  "unrecovered_gold_family_failed": {
+   "long_tail": 40,
+   "diversity": 22,
+   "cross_source": 17,
+   "preference": 16,
+   "temporal": 9,
+   "interest": 6,
+   "count": 4,
+   "keyword": 2
+  }
+ },
+ {
+  "model": "GPT-4o-mini",
+  "catalog": "Products",
+  "infeasible": 24,
+  "recovered": 0,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 0,
+  "recovered_median_proposals": null,
+  "recovered_own_family_flagged": {},
+  "infeasible_cause_predicate": {
+   "include_genres": 18,
+   "require_history_shelves": 4,
+   "exclude_history_genres": 1,
+   "max_per_genre:bolts": 1
+  },
+  "unrecovered_gold_family_failed": {
+   "diversity": 13,
+   "long_tail": 13,
+   "preference": 12,
+   "temporal": 5,
+   "cross_source": 5,
+   "interest": 3,
+   "count": 2,
+   "keyword": 2
+  }
+ },
+ {
+  "model": "GPT-4o",
+  "catalog": "Products",
+  "infeasible": 103,
+  "recovered": 18,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 5,
+  "recovered_median_proposals": 2.5,
+  "recovered_own_family_flagged": {
+   "long_tail": 10,
+   "cross_source": 7,
+   "count": 6,
+   "preference": 1
+  },
+  "infeasible_cause_predicate": {
+   "include_genres": 56,
+   "require_history_shelves": 14,
+   "exclude_read_authors": 14,
+   "min_long_tail_items": 10,
+   "genre_composition:distinct": 1,
+   "genre_composition:other": 1,
+   "genre_composition:epoxy-adhesives": 1,
+   "genre_composition:cutting-burrs": 1,
+   "genre_composition:pins": 1,
+   "max_per_genre:apparel": 1,
+   "genre_composition:fittings": 1,
+   "genre_composition:min_distinct_genres": 1,
+   "genre_composition:screws": 1
+  },
+  "unrecovered_gold_family_failed": {
+   "diversity": 43,
+   "long_tail": 41,
+   "preference": 16,
+   "count": 12,
+   "temporal": 10,
+   "cross_source": 9,
+   "keyword": 7,
+   "interest": 5
+  }
+ },
+ {
+  "model": "GPT-5.6-sol",
+  "catalog": "Products",
+  "infeasible": 120,
+  "recovered": 31,
+  "verifier_ever_passed": 0,
+  "recovered_first_proposal": 21,
+  "recovered_median_proposals": 1,
+  "recovered_own_family_flagged": {
+   "preference": 30,
+   "temporal": 1,
+   "diversity": 1
+  },
+  "infeasible_cause_predicate": {
+   "include_genres": 120
+  },
+  "unrecovered_gold_family_failed": {
+   "diversity": 51,
+   "long_tail": 27,
+   "preference": 8,
+   "cross_source": 7,
+   "temporal": 4,
+   "count": 1,
+   "keyword": 1
+  }
+ }
+]

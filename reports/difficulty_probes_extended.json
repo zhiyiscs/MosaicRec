@@ -1,0 +1,100 @@
+[
+  {
+    "probe": "frozen",
+    "axis": "published difficulty",
+    "split_dir": "data/goodreads",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.4082,
+      "min": 0.00445,
+      "max": 0.67295
+    },
+    "csr_verifier_search_500": 0.84,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "frozen-products",
+    "axis": "published difficulty, second domain",
+    "split_dir": "data/amazon",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.34515,
+      "min": 0.01475,
+      "max": 0.7058
+    },
+    "csr_verifier_search_500": 0.9166666666666666,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "enlarged-search-space",
+    "axis": "pool 60->200, k up to 12",
+    "split_dir": "data/probe_hard",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.01105,
+      "min": 0.0,
+      "max": 0.24875
+    },
+    "csr_verifier_search_500": 0.2833333333333333,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "competing-families",
+    "axis": "diversity and long_tail both binding on every task",
+    "split_dir": "data/probe_tension",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.00585,
+      "min": 0.0,
+      "max": 0.10825
+    },
+    "csr_verifier_search_500": 0.4666666666666667,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "enlarged-set-size",
+    "axis": "k 4->25, pool 250, thresholds fitted to an extremal witness",
+    "split_dir": "data/probe_bigk",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.00155,
+      "min": 0.0,
+      "max": 0.4564
+    },
+    "csr_verifier_search_500": 0.05,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "scarce-pool",
+    "axis": "k=20 against a pool of 120, so early picks are near-forced",
+    "split_dir": "data/probe_tightpool",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.0273,
+      "min": 0.0,
+      "max": 0.36325
+    },
+    "csr_verifier_search_500": 0.08333333333333333,
+    "csr_sol_gold_spec": 1.0
+  },
+  {
+    "probe": "numeric-aggregate",
+    "axis": "summed ratings_count must land in a +-2% window (subset-sum)",
+    "split_dir": "data/probe_budget",
+    "solution_density": {
+      "tasks_sampled": 25,
+      "trials_per_task": 20000,
+      "median": 0.0001,
+      "min": 0.0,
+      "max": 0.04575
+    },
+    "csr_verifier_search_500": 0.03333333333333333,
+    "csr_sol_gold_spec": 1.0
+  }
+]

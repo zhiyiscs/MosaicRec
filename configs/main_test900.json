@@ -1,0 +1,70 @@
+{
+  "suite": "main_test900",
+  "split_dir": "data/goodreads",
+  "partition": "test",
+  "limit": null,
+  "k_values": [5, 10],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "random-pool",
+      "agent": "naive"
+    },
+    {
+      "name": "popularity",
+      "agent": "popularity"
+    },
+    {
+      "name": "gold-setblind",
+      "agent": "gold_setblind"
+    },
+    {
+      "name": "gold-spec__solver",
+      "agent": "solver"
+    },
+    {
+      "name": "rule-spec__solver",
+      "agent": "rule_solver"
+    },
+    {
+      "name": "predicted-spec__solver",
+      "agent": "hybrid",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 1200,
+      "temperature": 0.0
+    },
+    {
+      "name": "predicted-spec__llm",
+      "agent": "llm",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 1200,
+      "temperature": 0.0
+    },
+    {
+      "name": "gold-spec__llm",
+      "agent": "llm",
+      "track": "B",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 1200,
+      "temperature": 0.0
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "task_id": "mosaicrec_goodreads_910",
+  "positive_items": [
+    "1524309",
+    "1208731",
+    "981463",
+    "2644368",
+    "2962527",
+    "716944",
+    "3119338",
+    "894208"
+  ],
+  "constraint_families": [
+    "preference",
+    "count",
+    "temporal",
+    "keyword",
+    "cross_source",
+    "long_tail"
+  ],
+  "history_size": 100,
+  "future_size": 80,
+  "history_interactions": [
+    {
+      "item_id": "857445",
+      "stars": 4,
+      "date": "Wed Dec 19 13:12:41 -0800 2007",
+      "date_added": "Wed Dec 19 13:12:41 -0800 2007"
+    },
+    {
+      "item_id": "515904",
+      "stars": 5,
+      "date": "Wed Dec 19 13:15:19 -0800 2007",
+      "date_added": "Wed Dec 19 13:15:19 -0800 2007"
+    },
+    {
+      "item_id": "1030796",
+      "stars": 4,
+      "date": "Fri Dec 21 10:35:30 -0800 2007",
+      "date_added": "Fri Dec 21 10:35:30 -0800 2007"
+    },
+    {
+      "item_id": "953411",
+      "stars": 4,
+      "date": "Fri Dec 21 10:36:56 -0800 2007",
+      "date_added": "Fri Dec 21 10:36:56 -0800 2007"
+    },
+    {
+      "item_id": "37191",
+      "stars": 4,
+      "date": "Fri Dec 21 10:38:55 -0800 2007",
+      "date_added": "Fri Dec 21 10:38:55 -0800 2007"
+    },
+    {
+      "item_id": "1150058",
+      "stars": 4,
+      "date": "Sun Jan 06 14:06:49 -0800 2008",
+      "date_added": "Sun Jan 06 14:06:49 -0800 2008"
+    },
+    {
+      "item_id": "692825",
+      "stars": 4,
+      "date": "Mon Jan 07 11:48:08 -0800 2008",
+      "date_added": "Mon Jan 07 11:48:08 -0800 2008"
+    },
+    {
+      "item_id": "945658",
+      "stars": 5,
+      "date": "Tue Jan 08 18:11:05 -0800 2008",
+      "date_added": "Tue Jan 08 18:11:05 -0800 2008"
+    },
+    {
+      "item_id": "374069",
+      "stars": 4,
+      "date": "Tue Jan 08 18:18:49 -0800 2008",
+      "date_added": "Tue Jan 08 18:18:49 -0800 2008"
+    },
+    {
+      "item_id": "860744",
+      "stars": 4,
+      "date": "Fri Jan 11 08:55:17 -0800 2008",
+      "date_added": "Fri Jan 11 08:55:17 -0800 2008"
+    },
+    {
+      "item_id": "140181",
+      "stars": 4,
+      "date": "Fri Jan 11 08:56:47 -0800 2008",
+      "date_added": "Fri Jan 11 08:56:47 -0800 2008"
+    },
+    {
+      "item_id": "858152",
+      "stars": 4,
+      "date": "Fri Jan 11 09:08:37 -0800 2008",
+      "date_added": "Fri Jan 11 09:08:37 -0800 2008"
+    },
+    {
+      "item_id": "218152",
+      "stars": 4,
+      "date": "Fri Jan 11 09:39:01 -0800 2008",
+      "date_added": "Fri Jan 11 09:39:01 -0800 2008"
+    },
+    {
+      "item_id": "159061",
+      "stars": 5,
+      "date": "Fri Jan 11 09:40:25 -0800 2008",
+      "date_added": "Fri Jan 11 09:40:25 -0800 2008"
+    },
+    {
+      "item_id": "160192",
+      "stars": 4,
+      "date": "Fri Jan 11 18:16:02 -0800 2008",
+      "date_added": "Fri Jan 11 18:16:02 -0800 2008"
+    },
+    {
+      "item_id": "460548",
+      "stars": 4,
+      "date": "Fri Jan 11 20:04:06 -0800 2008",
+      "date_added": "Fri Jan 11 20:04:06 -0800 2008"
+    },
+    {
+      "item_id": "1293226",
+      "stars": 0,
+      "date": "Sun Jan 13 09:44:41 -0800 2008",
+      "date_added": "Sun Jan 13 09:44:41 -0800 2008"
+    },
+    {
+      "item_id": "2577159",
+      "stars": 3,
+      "date": "Mon Jan 14 14:39:43 -0800 2008",
+      "date_added": "Mon Jan 14 14:39:43 -0800 2008"
+    },
+    {
+      "item_id": "140133",
+      "stars": 5,
+      "date": "Mon Jan 14 14:44:15 -0800 2008",
+      "date_added": "Mon Jan 14 14:44:15 -0800 2008"
+    },
+    {
+      "item_id": "1074216",
+      "stars": 5,
+      "date": "Mon Jan 14 14:47:57 -0800 2008",
+      "date_added": "Mon Jan 14 14:47:57 -0800 2008"
+    },
+    {
+      "item_id": "88370",
+      "stars": 5,
+      "date": "Mon Jan 14 14:56:33 -0800 2008",
+      "date_added": "Mon Jan 14 14:56:33 -0800 2008"
+    },
+    {
+      "item_id": "1662943",
+      "stars": 4,
+      "date": "Mon Jan 14 15:00:13 -0800 2008",
+      "date_added": "Mon Jan 14 15:00:13 -0800 2008"
+    },
+    {
+      "item_id": "1074212",
+      "stars": 4,
+      "date": "Mon Jan 14 15:05:20 -0800 2008",
+      "date_added": "Mon Jan 14 15:05:20 -0800 2008"
+    },
+    {
+      "item_id": "2121669",
+      "stars": 3,
+      "date": "Mon Jan 14 15:07:33 -0800 2008",
+      "date_added": "Mon Jan 14 15:07:33 -0800 2008"
+    },
+    {
+      "item_id": "1296599",
+      "stars": 4,
+      "date": "Mon Jan 14 15:09:40 -0800 2008",
+      "date_added": "Mon Jan 14 15:09:40 -0800 2008"
+    },
+    {
+      "item_id": "426009",
+      "stars": 4,
+      "date": "Mon Jan 14 15:13:26 -0800 2008",
+      "date_added": "Mon Jan 14 15:13:26 -0800 2008"
+    },
+    {
+      "item_id": "1980209",
+      "stars": 4,
+      "date": "Mon Jan 14 15:19:51 -0800 2008",
+      "date_added": "Mon Jan 14 15:19:51 -0800 2008"
+    },
+    {
+      "item_id": "655520",
+      "stars": 3,
+      "date": "Mon Jan 14 15:35:31 -0800 2008",
+      "date_added": "Mon Jan 14 15:35:31 -0800 2008"
+    },
+    {
+      "item_id": "857861",
+      "stars": 5,
+      "date": "Wed Jan 16 05:39:11 -0800 2008",
+      "date_added": "Wed Jan 16 05:39:11 -0800 2008"
+    },
+    {
+      "item_id": "389065",
+      "stars": 5,
+      "date": "Wed Jan 16 13:32:47 -0800 2008",
+      "date_added": "Wed Jan 16 13:32:47 -0800 2008"
+    },
+    {
+      "item_id": "153540",
+      "stars": 5,
+      "date": "Mon Jan 21 11:25:03 -0800 2008",
+      "date_added": "Mon Jan 21 11:25:03 -0800 2008"
+    },
+    {
+      "item_id": "972052",
+      "stars": 4,
+      "date": "Mon Jan 21 12:39:02 -0800 2008",
+      "date_added": "Mon Jan 21 12:39:02 -0800 2008"
+    },
+    {
+      "item_id": "356390",
+      "stars": 5,
+      "date": "Thu Jan 24 06:21:55 -0800 2008",
+      "date_added": "Thu Jan 24 06:21:55 -0800 2008"
+    },
+    {
+      "item_id": "352605",
+      "stars": 4,
+      "date": "Fri Jan 25 18:45:07 -0800 2008",
+      "date_added": "Fri Jan 25 18:45:07 -0800 2008"
+    },
+    {
+      "item_id": "183524",
+      "stars": 4,
+      "date": "Sat Jan 26 07:57:32 -0800 2008",
+      "date_added": "Sat Jan 26 07:57:32 -0800 2008"
+    },
+    {
+      "item_id": "885190",
+      "stars": 4,
+      "date": "Sat Jan 26 08:05:41 -0800 2008",
+      "date_added": "Sat Jan 26 08:05:41 -0800 2008"
+    },
+    {
+      "item_id": "635083",
+      "stars": 4,
+      "date": "Sat Jan 26 08:07:31 -0800 2008",
+      "date_added": "Sat Jan 26 08:07:31 -0800 2008"
+    },
+    {
+      "item_id": "858104",
+      "stars": 5,
+      "date": "Sat Jan 26 08:30:43 -0800 2008",
+      "date_added": "Sat Jan 26 08:30:43 -0800 2008"
+    },
+    {
+      "item_id": "1124107",
+      "stars": 4,
+      "date": "Sat Jan 26 08:43:03 -0800 2008",
+      "date_added": "Sat Jan 26 08:43:03 -0800 2008"
+    },
+    {
+      "item_id": "300394",
+      "stars": 5,
+      "date": "Sat Jan 26 08:45:21 -0800 2008",
+      "date_added": "Sat Jan 26 08:45:21 -0800 2008"
+    },
+    {
+      "item_id": "587328",
+      "stars": 5,
+      "date": "Sat Jan 26 08:49:29 -0800 2008",
+      "date_added": "Sat Jan 26 08:49:29 -0800 2008"
+    },
+    {
+      "item_id": "357004",
+      "stars": 4,
+      "date": "Sat Jan 26 08:51:16 -0800 2008",
+      "date_added": "Sat Jan 26 08:51:16 -0800 2008"
+    },
+    {
+      "item_id": "645313",
+      "stars": 3,
+      "date": "Sat Jan 26 10:55:35 -0800 2008",
+      "date_added": "Sat Jan 26 10:55:35 -0800 2008"
+    },
+    {
+      "item_id": "2384530",
+      "stars": 4,
+      "date": "Sun Jan 27 10:31:31 -0800 2008",
+      "date_added": "Sun Jan 27 10:31:31 -0800 2008"
+    },
+    {
+      "item_id": "212995",
+      "stars": 4,
+      "date": "Sun Jan 27 10:38:40 -0800 2008",
+      "date_added": "Sun Jan 27 10:38:40 -0800 2008"
+    },
+    {
+      "item_id": "1215867",
+      "stars": 3,
+      "date": "Sun Jan 27 10:42:29 -0800 2008",
+      "date_added": "Sun Jan 27 10:42:29 -0800 2008"
+    },
+    {
+      "item_id": "899608",
+      "stars": 5,
+      "date": "Sun Jan 27 10:44:58 -0800 2008",
+      "date_added": "Sun Jan 27 10:44:58 -0800 2008"
+    },
+    {
+      "item_id": "224514",
+      "stars": 4,
+      "date": "Sun Jan 27 10:47:46 -0800 2008",
+      "date_added": "Sun Jan 27 10:47:46 -0800 2008"
+    },
+    {
+      "item_id": "160943",
+      "stars": 5,
+      "date": "Sun Jan 27 10:50:18 -0800 2008",
+      "date_added": "Sun Jan 27 10:50:18 -0800 2008"
+    },
+    {
+      "item_id": "1259452",
+      "stars": 5,
+      "date": "Sun Jan 27 10:52:48 -0800 2008",
+      "date_added": "Sun Jan 27 10:52:48 -0800 2008"
+    },
+    {
+      "item_id": "1298568",
+      "stars": 4,
+      "date": "Sun Jan 27 11:52:38 -0800 2008",
+      "date_added": "Sun Jan 27 11:52:38 -0800 2008"
+    },
+    {
+      "item_id": "1172141",
+      "stars": 4,
+      "date": "Sun Jan 27 12:21:37 -0800 2008",
+      "date_added": "Sun Jan 27 12:21:37 -0800 2008"
+    },
+    {
+      "item_id": "658035",
+      "stars": 4,
+      "date": "Sun Jan 27 12:32:27 -0800 2008",
+      "date_added": "Sun Jan 27 12:32:27 -0800 2008"
+    },
+    {
+      "item_id": "1238740",
+      "stars": 3,
+      "date": "Sun Jan 27 12:34:37 -0800 2008",
+      "date_added": "Sun Jan 27 12:34:37 -0800 2008"
+    },
+    {
+      "item_id": "977309",
+      "stars": 4,
+      "date": "Sun Jan 27 12:39:46 -0800 2008",
+      "date_added": "Sun Jan 27 12:39:46 -0800 2008"
+    },
+    {
+      "item_id": "1792246",
+      "stars": 3,
+      "date": "Sun Jan 27 14:16:50 -0800 2008",
+      "date_added": "Sun Jan 27 14:16:50 -0800 2008"
+    },
+    {
+      "item_id": "734373",
+      "stars": 4,
+      "date": "Sun Jan 27 14:21:11 -0800 2008",
+      "date_added": "Sun Jan 27 14:21:11 -0800 2008"
+    },
+    {
+      "item_id": "627638",
+      "stars": 4,
+      "date": "Sun Jan 27 14:24:15 -0800 2008",
+      "date_added": "Sun Jan 27 14:24:15 -0800 2008"
+    },
+    {
+      "item_id": "1197395",
+      "stars": 3,
+      "date": "Sun Jan 27 14:31:43 -0800 2008",
+      "date_added": "Sun Jan 27 14:31:43 -0800 2008"
+    },
+    {
+      "item_id": "2679488",
+      "stars": 3,
+      "date": "Sun Jan 27 14:38:53 -0800 2008",
+      "date_added": "Sun Jan 27 14:38:53 -0800 2008"
+    },
+    {
+      "item_id": "934684",
+      "stars": 4,
+      "date": "Sun Jan 27 14:43:17 -0800 2008",
+      "date_added": "Sun Jan 27 14:43:17 -0800 2008"
+    },
+    {
+      "item_id": "915656",
+      "stars": 3,
+      "date": "Sun Jan 27 14:48:25 -0800 2008",
+      "date_added": "Sun Jan 27 14:48:25 -0800 2008"
+    },
+    {
+      "item_id": "323550",
+      "stars": 3,
+      "date": "Sun Jan 27 14:51:16 -0800 2008",
+      "date_added": "Sun Jan 27 14:51:16 -0800 2008"
+    },
+    {
+      "item_id": "911580",
+      "stars": 4,
+      "date": "Sun Jan 27 15:01:42 -0800 2008",
+      "date_added": "Sun Jan 27 15:01:42 -0800 2008"
+    },
+    {
+      "item_id": "1420190",
+      "stars": 4,
+      "date": "Sun Jan 27 15:04:41 -0800 2008",
+      "date_added": "Sun Jan 27 15:04:41 -0800 2008"
+    },
+    {
+      "item_id": "332575",
+      "stars": 4,
+      "date": "Sun Jan 27 15:07:21 -0800 2008",
+      "date_added": "Sun Jan 27 15:07:21 -0800 2008"
+    },
+    {
+      "item_id": "875947",
+      "stars": 4,
+      "date": "Sun Jan 27 15:09:42 -0800 2008",
+      "date_added": "Sun Jan 27 15:09:42 -0800 2008"
+    },
+    {
+      "item_id": "2679861",
+      "stars": 4,
+      "date": "Sun Jan 27 15:24:46 -0800 2008",
+      "date_added": "Sun Jan 27 15:24:46 -0800 2008"
+    },
+    {
+      "item_id": "397157",
+      "stars": 3,
+      "date": "Sun Jan 27 15:28:24 -0800 2008",
+      "date_added": "Sun Jan 27 15:28:24 -0800 2008"
+    },
+    {
+      "item_id": "446759",
+      "stars": 4,
+      "date": "Sun Jan 27 15:37:42 -0800 2008",
+      "date_added": "Sun Jan 27 15:37:42 -0800 2008"
+    },
+    {
+      "item_id": "199617",
+      "stars": 4,
+      "date": "Sun Jan 27 15:40:59 -0800 2008",
+      "date_added": "Sun Jan 27 15:40:59 -0800 2008"
+    },
+    {
+      "item_id": "1105004",
+      "stars": 4,
+      "date": "Sun Jan 27 16:03:33 -0800 2008",
+      "date_added": "Sun Jan 27 16:03:33 -0800 2008"
+    },
+    {
+      "item_id": "797766",
+      "stars": 3,
+      "date": "Sun Jan 27 16:06:21 -0800 2008",
+      "date_added": "Sun Jan 27 16:06:21 -0800 2008"
+    },
+    {
+      "item_id": "645090",
+      "stars": 4,
+      "date": "Sun Jan 27 16:09:39 -0800 2008",
+      "date_added": "Sun Jan 27 16:09:39 -0800 2008"
+    },
+    {
+      "item_id": "88714",
+      "stars": 4,
+      "date": "Sun Jan 27 17:36:36 -0800 2008",
+      "date_added": "Sun Jan 27 17:36:36 -0800 2008"
+    },
+    {
+      "item_id": "918414",
+      "stars": 3,
+      "date": "Mon Jan 28 12:44:31 -0800 2008",
+      "date_added": "Mon Jan 28 12:44:31 -0800 2008"
+    },
+    {
+      "item_id": "1346369",
+      "stars": 4,
+      "date": "Mon Jan 28 13:46:47 -0800 2008",
+      "date_added": "Mon Jan 28 13:46:47 -0800 2008"
+    },
+    {
+      "item_id": "29124",
+      "stars": 4,
+      "date": "Fri Feb 01 07:24:53 -0800 2008",
+      "date_added": "Fri Feb 01 07:24:53 -0800 2008"
+    },
+    {
+      "item_id": "1709300",
+      "stars": 4,
+      "date": "Mon Feb 04 13:23:05 -0800 2008",
+      "date_added": "Mon Feb 04 13:23:05 -0800 2008"
+    },
+    {
+      "item_id": "293595",
+      "stars": 4,
+      "date": "Mon Feb 04 13:26:40 -0800 2008",
+      "date_added": "Mon Feb 04 13:26:40 -0800 2008"
+    },
+    {
+      "item_id": "1708000",
+      "stars": 4,
+      "date": "Wed Feb 06 07:30:04 -0800 2008",
+      "date_added": "Wed Feb 06 07:30:04 -0800 2008"
+    },
+    {
+      "item_id": "1608780",
+      "stars": 3,
+      "date": "Thu Feb 07 19:18:09 -0800 2008",
+      "date_added": "Thu Feb 07 19:18:09 -0800 2008"
+    },
+    {
+      "item_id": "556511",
+      "stars": 3,
+      "date": "Thu Feb 07 19:53:46 -0800 2008",
+      "date_added": "Thu Feb 07 19:53:46 -0800 2008"
+    },
+    {
+      "item_id": "393670",
+      "stars": 3,
+      "date": "Thu Feb 07 19:57:07 -0800 2008",
+      "date_added": "Thu Feb 07 19:57:07 -0800 2008"
+    },
+    {
+      "item_id": "2068986",
+      "stars": 4,
+      "date": "Sun Feb 10 14:23:32 -0800 2008",
+      "date_added": "Sun Feb 10 14:23:32 -0800 2008"
+    },
+    {
+      "item_id": "158254",
+      "stars": 5,
+      "date": "Sun Feb 10 14:26:41 -0800 2008",
+      "date_added": "Sun Feb 10 14:26:41 -0800 2008"
+    },
+    {
+      "item_id": "304895",
+      "stars": 3,
+      "date": "Mon Feb 11 08:04:56 -0800 2008",
+      "date_added": "Mon Feb 11 08:04:56 -0800 2008"
+    },
+    {
+      "item_id": "50",
+      "stars": 4,
+      "date": "Wed Feb 13 17:48:38 -0800 2008",
+      "date_added": "Wed Feb 13 17:48:38 -0800 2008"
+    },
+    {
+      "item_id": "2718",
+      "stars": 5,
+      "date": "Wed Feb 13 19:00:50 -0800 2008",
+      "date_added": "Wed Feb 13 19:00:50 -0800 2008"
+    },
+    {
+      "item_id": "2334397",
+      "stars": 5,
+      "date": "Wed Feb 13 19:06:59 -0800 2008",
+      "date_added": "Wed Feb 13 19:06:59 -0800 2008"
+    },
+    {
+      "item_id": "515906",
+      "stars": 4,
+      "date": "Sat Feb 23 07:49:30 -0800 2008",
+      "date_added": "Sat Feb 23 07:49:30 -0800 2008"
+    },
+    {
+      "item_id": "98457",
+      "stars": 4,
+      "date": "Sun Feb 24 08:20:21 -0800 2008",
+      "date_added": "Sun Feb 24 08:20:21 -0800 2008"
+    },
+    {
+      "item_id": "2140514",
+      "stars": 4,
+      "date": "Sun Feb 24 08:22:35 -0800 2008",
+      "date_added": "Sun Feb 24 08:22:35 -0800 2008"
+    },
+    {
+      "item_id": "231850",
+      "stars": 3,
+      "date": "Sun Feb 24 13:01:31 -0800 2008",
+      "date_added": "Sun Feb 24 13:01:31 -0800 2008"
+    },
+    {
+      "item_id": "512740",
+      "stars": 4,
+      "date": "Sun Feb 24 14:15:11 -0800 2008",
+      "date_added": "Sun Feb 24 14:15:11 -0800 2008"
+    },
+    {
+      "item_id": "354452",
+      "stars": 3,
+      "date": "Sun Feb 24 14:19:06 -0800 2008",
+      "date_added": "Sun Feb 24 14:19:06 -0800 2008"
+    },
+    {
+      "item_id": "1826207",
+      "stars": 5,
+      "date": "Tue Feb 26 18:38:39 -0800 2008",
+      "date_added": "Tue Feb 26 18:38:39 -0800 2008"
+    },
+    {
+      "item_id": "649015",
+      "stars": 4,
+      "date": "Wed Feb 27 05:16:38 -0800 2008",
+      "date_added": "Wed Feb 27 05:16:38 -0800 2008"
+    },
+    {
+      "item_id": "815299",
+      "stars": 4,
+      "date": "Wed Feb 27 05:20:16 -0800 2008",
+      "date_added": "Wed Feb 27 05:20:16 -0800 2008"
+    },
+    {
+      "item_id": "762459",
+      "stars": 4,
+      "date": "Wed Feb 27 05:33:12 -0800 2008",
+      "date_added": "Wed Feb 27 05:33:12 -0800 2008"
+    }
+  ],
+  "query_modes": {
+    "preference": "stated_exact",
+    "count": "stated_exact",
+    "temporal": "stated_exact",
+    "keyword": "stated_exact",
+    "cross_source": "stated_exact",
+    "long_tail": "stated_exact"
+  },
+  "pool_composition": {
+    "positive": 8,
+    "year_violator": 10,
+    "exclude_violator": 1,
+    "already_read": 5,
+    "distractor": 9,
+    "popularity": 27
+  },
+  "num_constraints": 6,
+  "task_graph": [
+    {
+      "predicate": "include_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_publication_year",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_items",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "user_history"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "keyword",
+      "family": "keyword",
+      "scope": "item_level",
+      "sources": [
+        "semantic_metadata"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_new_authors",
+      "family": "cross_source",
+      "scope": "set_level",
+      "sources": [
+        "user_history",
+        "structured_catalog"
+      ],
+      "cross_source": true,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "target_size",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "context_policy"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_per_author",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_long_tail_items",
+      "family": "long_tail",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    }
+  ],
+  "required_sources": [
+    "context_policy",
+    "semantic_metadata",
+    "structured_catalog",
+    "user_history"
+  ],
+  "num_sources": 4,
+  "num_cross_source_joins": 1,
+  "num_set_level_constraints": 2,
+  "soft_preferences": [],
+  "future_items": [
+    "1524309",
+    "282773",
+    "1235200",
+    "1208731",
+    "981463",
+    "2644368",
+    "1535111",
+    "2962527",
+    "716944",
+    "283677",
+    "3119338",
+    "894208",
+    "1635691",
+    "2832782",
+    "100330",
+    "2955046",
+    "1336832",
+    "658592",
+    "2114086",
+    "736347",
+    "1908511",
+    "349129",
+    "2768169",
+    "607932",
+    "619833",
+    "2696168",
+    "3358696",
+    "1787244",
+    "2242634",
+    "142092",
+    "2250397",
+    "695773",
+    "58929",
+    "280897",
+    "220596",
+    "4908216",
+    "2881389",
+    "705429",
+    "437926",
+    "330918",
+    "2859449",
+    "3694726",
+    "2614077",
+    "1918926",
+    "2848345",
+    "2904907",
+    "3280062",
+    "3934068",
+    "5981012",
+    "1342812",
+    "6124878",
+    "3463007",
+    "3231457",
+    "2255564",
+    "857594",
+    "3998943",
+    "280896",
+    "6418815",
+    "6766826",
+    "785125",
+    "6659537",
+    "6543776",
+    "7386860",
+    "587312",
+    "2300695",
+    "548281",
+    "5530988",
+    "8411631",
+    "1100072",
+    "1918813",
+    "16101018",
+    "1961786",
+    "17333265",
+    "1524804",
+    "14999726",
+    "525440",
+    "157993",
+    "22098550",
+    "16285053",
+    "24271"
+  ],
+  "future_pos_candidate_coverage": 0.1,
+  "constraint_compatible_future": 0.625,
+  "candidate_buckets": {
+    "exact_one_violation": [
+      "945690",
+      "6794978",
+      "658035",
+      "3020193",
+      "536033",
+      "873340",
+      "10453",
+      "489941",
+      "285767",
+      "1337515",
+      "1717864",
+      "598117",
+      "343718",
+      "2140514",
+      "22926534",
+      "68517",
+      "816631",
+      "2718",
+      "232576",
+      "1199683",
+      "4883204",
+      "252232",
+      "592807",
+      "6386790",
+      "6218002",
+      "29563587"
+    ],
+    "multi_violation": [
+      "875947",
+      "156884",
+      "8651048",
+      "645090",
+      "6333003",
+      "422579",
+      "484167",
+      "10858446",
+      "27418",
+      "1083032",
+      "14655",
+      "75494",
+      "15736709",
+      "248884",
+      "123217"
+    ],
+    "valid_distractor": [
+      "1434624",
+      "7229730",
+      "7298302",
+      "10246707",
+      "28198324",
+      "773480",
+      "1200800",
+      "576565",
+      "3186693",
+      "34228367",
+      "28450982"
+    ]
+  },
+  "set_pressure": {
+    "trials": 64,
+    "item_valid_candidates": 19,
+    "set_blind_failure_rate": 0.7969,
+    "binding_family_rates": {
+      "count": 0.0,
+      "cross_source": 0.0,
+      "long_tail": 0.7969
+    }
+  },
+  "build_version": 2,
+  "build_fingerprint": "25febd5af78421736ca0ddc50433171bb61fa451fd3288cedf271d727d8a4b13"
+}

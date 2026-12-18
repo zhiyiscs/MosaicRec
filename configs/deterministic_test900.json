@@ -1,0 +1,15 @@
+{
+  "suite": "main_test900",
+  "split_dir": "data/goodreads",
+  "partition": "test",
+  "limit": null,
+  "k_values": [5, 10],
+  "open_size": false,
+  "runs": [
+    {"name": "random-pool", "agent": "naive"},
+    {"name": "popularity", "agent": "popularity"},
+    {"name": "gold-setblind", "agent": "gold_setblind"},
+    {"name": "gold-spec__solver", "agent": "solver"},
+    {"name": "rule-spec__solver", "agent": "rule_solver"}
+  ]
+}

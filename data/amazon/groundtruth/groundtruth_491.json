@@ -1,0 +1,361 @@
+{
+  "task_id": "mosaicrec_amazon_491",
+  "positive_items": [
+    "B0C2GZ1MCG",
+    "B09RH83JNS",
+    "B096D3ZVCC"
+  ],
+  "constraint_families": [
+    "preference",
+    "count",
+    "temporal",
+    "interest",
+    "cross_source",
+    "long_tail"
+  ],
+  "history_size": 21,
+  "future_size": 9,
+  "history_interactions": [
+    {
+      "item_id": "B008WWC6FU",
+      "stars": 4.0,
+      "date": "1403790262000",
+      "timestamp": 1403790262000
+    },
+    {
+      "item_id": "B0B63XYMJS",
+      "stars": 4.0,
+      "date": "1420839457000",
+      "timestamp": 1420839457000
+    },
+    {
+      "item_id": "B00004RHKV",
+      "stars": 5.0,
+      "date": "1424631154000",
+      "timestamp": 1424631154000
+    },
+    {
+      "item_id": "B00L8NRV2S",
+      "stars": 3.0,
+      "date": "1525728353030",
+      "timestamp": 1525728353030
+    },
+    {
+      "item_id": "B0B888XQDF",
+      "stars": 4.0,
+      "date": "1528128795995",
+      "timestamp": 1528128795995
+    },
+    {
+      "item_id": "B07WJ8MW7W",
+      "stars": 4.0,
+      "date": "1568236934865",
+      "timestamp": 1568236934865
+    },
+    {
+      "item_id": "B00H3R9S1K",
+      "stars": 5.0,
+      "date": "1575286170339",
+      "timestamp": 1575286170339
+    },
+    {
+      "item_id": "B09C356KN1",
+      "stars": 5.0,
+      "date": "1586024682677",
+      "timestamp": 1586024682677
+    },
+    {
+      "item_id": "B082N647XH",
+      "stars": 5.0,
+      "date": "1590418038498",
+      "timestamp": 1590418038498
+    },
+    {
+      "item_id": "B07TZ4YRSX",
+      "stars": 4.0,
+      "date": "1591035760971",
+      "timestamp": 1591035760971
+    },
+    {
+      "item_id": "B0B3DK58NM",
+      "stars": 5.0,
+      "date": "1593196410613",
+      "timestamp": 1593196410613
+    },
+    {
+      "item_id": "B08C7DMG9B",
+      "stars": 5.0,
+      "date": "1594232857805",
+      "timestamp": 1594232857805
+    },
+    {
+      "item_id": "B085ZYT46R",
+      "stars": 5.0,
+      "date": "1598189452925",
+      "timestamp": 1598189452925
+    },
+    {
+      "item_id": "B08BDLL6CD",
+      "stars": 5.0,
+      "date": "1605911041068",
+      "timestamp": 1605911041068
+    },
+    {
+      "item_id": "B08XBY66XB",
+      "stars": 5.0,
+      "date": "1606005167017",
+      "timestamp": 1606005167017
+    },
+    {
+      "item_id": "B0BM95BWHM",
+      "stars": 4.0,
+      "date": "1620846503801",
+      "timestamp": 1620846503801
+    },
+    {
+      "item_id": "B091ZHKMLP",
+      "stars": 4.0,
+      "date": "1624047152048",
+      "timestamp": 1624047152048
+    },
+    {
+      "item_id": "B09B212JTN",
+      "stars": 4.0,
+      "date": "1635191296138",
+      "timestamp": 1635191296138
+    },
+    {
+      "item_id": "B08964DFX3",
+      "stars": 5.0,
+      "date": "1635903354695",
+      "timestamp": 1635903354695
+    },
+    {
+      "item_id": "B0C4SMVSMQ",
+      "stars": 5.0,
+      "date": "1643824649646",
+      "timestamp": 1643824649646
+    },
+    {
+      "item_id": "B0BHN2FJPJ",
+      "stars": 5.0,
+      "date": "1651183394636",
+      "timestamp": 1651183394636
+    }
+  ],
+  "query_modes": {
+    "preference": "stated_exact",
+    "count": "stated_fuzzy",
+    "temporal": "stated_exact",
+    "interest": "stated_exact",
+    "cross_source": "inferred",
+    "long_tail": "stated_exact"
+  },
+  "pool_composition": {
+    "positive": 3,
+    "year_violator": 0,
+    "exclude_violator": 12,
+    "already_read": 5,
+    "author_violator": 6,
+    "genre_explore_violator": 0,
+    "distractor": 15,
+    "popularity": 19
+  },
+  "num_constraints": 6,
+  "task_graph": [
+    {
+      "predicate": "include_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "include_shelves",
+      "family": "interest",
+      "scope": "item_level",
+      "sources": [
+        "semantic_metadata"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_items",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "user_history"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_authors",
+      "family": "cross_source",
+      "scope": "cross_source",
+      "sources": [
+        "user_history",
+        "structured_catalog"
+      ],
+      "cross_source": true,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_history_genres",
+      "family": "cross_source",
+      "scope": "cross_source",
+      "sources": [
+        "user_history",
+        "structured_catalog"
+      ],
+      "cross_source": true,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "target_size",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "context_policy"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_per_author",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_long_tail_items",
+      "family": "long_tail",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    }
+  ],
+  "required_sources": [
+    "context_policy",
+    "semantic_metadata",
+    "structured_catalog",
+    "user_history"
+  ],
+  "num_sources": 4,
+  "num_cross_source_joins": 2,
+  "num_set_level_constraints": 2,
+  "soft_preferences": [
+    "match_recent_taste"
+  ],
+  "future_items": [
+    "B0BGP84KMF",
+    "B09WXZRRBT",
+    "B099W3KSWW",
+    "B0C2GZ1MCG",
+    "B09RH83JNS",
+    "B09TVWFB1W",
+    "B09WK66QJX",
+    "B0BFKP4H7Y",
+    "B096D3ZVCC"
+  ],
+  "future_pos_candidate_coverage": 0.3333,
+  "constraint_compatible_future": 0.3333,
+  "candidate_buckets": {
+    "exact_one_violation": [
+      "B013I6UM2I",
+      "B075SZ64B7",
+      "B00880BQBG",
+      "B00A9N50DU",
+      "B01DO2IQGU",
+      "B0894TVKC6",
+      "B00A9HHTCQ",
+      "B06XD9N8BW",
+      "B074V8GJ9Q",
+      "B0C4KXKLBH",
+      "B072JF7V1D",
+      "B09WZVCCZ7",
+      "B08526CYPT",
+      "B0C7LT2BV5",
+      "B01DVGTE8I"
+    ],
+    "multi_violation": [
+      "B07JJLLFXJ",
+      "B09LTXH2C2",
+      "B0B65W553Z",
+      "B00GORNGM2",
+      "B07SJ7K3QN",
+      "B0B3F96MH2",
+      "B0B888XQDF",
+      "B077XLS2SJ",
+      "B07YDRJGJ9",
+      "B0BF55H795",
+      "B07WJ8MW7W",
+      "B07471GW41",
+      "B09G7GH2FH",
+      "B00GORXQNG",
+      "B0B3DK58NM",
+      "B0BV8ZLYRN",
+      "B087D8RS6G",
+      "B09WQTXJRK",
+      "B00O9GPEDO",
+      "B000FK9HH2",
+      "B07YM5ZHS9",
+      "B0BHN2FJPJ",
+      "B00004RHKV",
+      "B00GORYMKC",
+      "B006NXIH26",
+      "B0BZK3X11C",
+      "B0C5LR5N65",
+      "B00005NZ1G"
+    ],
+    "valid_distractor": [
+      "B07FB59DJY",
+      "B07H7QWX41",
+      "B0B8C87GM9",
+      "B0C8ZMC8JG",
+      "B09R4HLWCP",
+      "B000LNIBGG",
+      "B09GFCT2RL",
+      "B000BPB2OW",
+      "B00U5OFXB2",
+      "B00GTYSDZU",
+      "B00IGIOQ58",
+      "B000BPNOMU",
+      "B08BFB8NV4",
+      "B01BH4FLCE"
+    ]
+  },
+  "set_pressure": {
+    "trials": 64,
+    "item_valid_candidates": 17,
+    "set_blind_failure_rate": 0.6094,
+    "binding_family_rates": {
+      "count": 0.0,
+      "cross_source": 0.0,
+      "long_tail": 0.6094
+    }
+  },
+  "build_version": 2,
+  "build_fingerprint": "9da7fb40a12d2f804bfacecd7c3630a4b5cab287289faa23fecf2a08aa31b556"
+}

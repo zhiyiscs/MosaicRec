@@ -1,0 +1,595 @@
+{
+  "task_id": "mosaicrec_goodreads_58",
+  "positive_items": [
+    "1199515",
+    "10896899",
+    "164532",
+    "4702604",
+    "3027086",
+    "4947",
+    "3160855",
+    "996521",
+    "93531",
+    "9938969",
+    "30122",
+    "1831904",
+    "25986313",
+    "27984456",
+    "23315828",
+    "373998",
+    "3342114",
+    "3885051",
+    "8183325",
+    "29394199"
+  ],
+  "constraint_families": [
+    "preference",
+    "count",
+    "temporal",
+    "interest",
+    "cross_source",
+    "diversity",
+    "long_tail",
+    "budget"
+  ],
+  "history_size": 22,
+  "future_size": 5,
+  "history_interactions": [
+    {
+      "item_id": "41667",
+      "stars": 2,
+      "date": "Thu May 01 10:03:43 -0700 2008",
+      "date_added": "Thu May 01 10:03:43 -0700 2008"
+    },
+    {
+      "item_id": "1809465",
+      "stars": 2,
+      "date": "Mon May 05 14:10:09 -0700 2008",
+      "date_added": "Mon May 05 14:10:09 -0700 2008"
+    },
+    {
+      "item_id": "2859449",
+      "stars": 2,
+      "date": "Tue May 20 11:45:36 -0700 2008",
+      "date_added": "Tue May 20 11:45:36 -0700 2008"
+    },
+    {
+      "item_id": "769869",
+      "stars": 4,
+      "date": "Tue Jun 03 10:38:23 -0700 2008",
+      "date_added": "Tue Jun 03 10:38:23 -0700 2008"
+    },
+    {
+      "item_id": "171364",
+      "stars": 3,
+      "date": "Tue Jun 03 10:54:52 -0700 2008",
+      "date_added": "Tue Jun 03 10:54:52 -0700 2008"
+    },
+    {
+      "item_id": "1807231",
+      "stars": 3,
+      "date": "Tue Jun 03 11:05:30 -0700 2008",
+      "date_added": "Tue Jun 03 11:05:30 -0700 2008"
+    },
+    {
+      "item_id": "2112927",
+      "stars": 4,
+      "date": "Tue Jun 03 11:07:51 -0700 2008",
+      "date_added": "Tue Jun 03 11:07:51 -0700 2008"
+    },
+    {
+      "item_id": "2254246",
+      "stars": 4,
+      "date": "Tue Jun 03 12:06:33 -0700 2008",
+      "date_added": "Tue Jun 03 12:06:33 -0700 2008"
+    },
+    {
+      "item_id": "907727",
+      "stars": 5,
+      "date": "Tue Jun 03 12:11:13 -0700 2008",
+      "date_added": "Tue Jun 03 12:11:13 -0700 2008"
+    },
+    {
+      "item_id": "2726742",
+      "stars": 2,
+      "date": "Tue Jun 03 12:17:52 -0700 2008",
+      "date_added": "Tue Jun 03 12:17:52 -0700 2008"
+    },
+    {
+      "item_id": "2283146",
+      "stars": 2,
+      "date": "Fri Jun 13 13:22:06 -0700 2008",
+      "date_added": "Fri Jun 13 13:22:06 -0700 2008"
+    },
+    {
+      "item_id": "3238300",
+      "stars": 4,
+      "date": "Fri Jun 13 13:25:11 -0700 2008",
+      "date_added": "Fri Jun 13 13:25:11 -0700 2008"
+    },
+    {
+      "item_id": "1788118",
+      "stars": 5,
+      "date": "Thu Jun 19 07:14:11 -0700 2008",
+      "date_added": "Thu Jun 19 07:14:11 -0700 2008"
+    },
+    {
+      "item_id": "130240",
+      "stars": 3,
+      "date": "Thu Jun 19 07:37:55 -0700 2008",
+      "date_added": "Thu Jun 19 07:37:55 -0700 2008"
+    },
+    {
+      "item_id": "2679470",
+      "stars": 3,
+      "date": "Fri Jun 20 06:53:49 -0700 2008",
+      "date_added": "Fri Jun 20 06:53:49 -0700 2008"
+    },
+    {
+      "item_id": "3163377",
+      "stars": 4,
+      "date": "Fri Jun 20 07:34:44 -0700 2008",
+      "date_added": "Fri Jun 20 07:34:44 -0700 2008"
+    },
+    {
+      "item_id": "3528038",
+      "stars": 3,
+      "date": "Mon Jun 23 15:16:22 -0700 2008",
+      "date_added": "Mon Jun 23 15:16:22 -0700 2008"
+    },
+    {
+      "item_id": "2864473",
+      "stars": 3,
+      "date": "Mon Jun 30 12:05:58 -0700 2008",
+      "date_added": "Mon Jun 30 12:05:58 -0700 2008"
+    },
+    {
+      "item_id": "3332183",
+      "stars": 4,
+      "date": "Tue Jul 01 10:37:03 -0700 2008",
+      "date_added": "Tue Jul 01 10:37:03 -0700 2008"
+    },
+    {
+      "item_id": "2216460",
+      "stars": 4,
+      "date": "Tue Jul 01 10:42:54 -0700 2008",
+      "date_added": "Tue Jul 01 10:42:54 -0700 2008"
+    },
+    {
+      "item_id": "3101374",
+      "stars": 5,
+      "date": "Tue Jul 01 10:50:23 -0700 2008",
+      "date_added": "Tue Jul 01 10:50:23 -0700 2008"
+    },
+    {
+      "item_id": "3307254",
+      "stars": 4,
+      "date": "Wed Jul 02 14:37:47 -0700 2008",
+      "date_added": "Wed Jul 02 14:37:47 -0700 2008"
+    }
+  ],
+  "query_modes": {
+    "preference": "inferred",
+    "count": "stated_exact",
+    "temporal": "stated_fuzzy",
+    "interest": "stated_exact",
+    "cross_source": "inferred",
+    "diversity": "stated_exact",
+    "long_tail": "stated_exact",
+    "budget": "stated_exact"
+  },
+  "pool_composition": {
+    "positive": 4,
+    "year_violator": 49,
+    "exclude_violator": 6,
+    "already_read": 22,
+    "author_violator": 29,
+    "distractor": 44,
+    "popularity": 96
+  },
+  "num_constraints": 8,
+  "task_graph": [
+    {
+      "predicate": "include_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_genres",
+      "family": "preference",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "include_shelves",
+      "family": "interest",
+      "scope": "item_level",
+      "sources": [
+        "semantic_metadata"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_publication_year",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_items",
+      "family": "temporal",
+      "scope": "item_level",
+      "sources": [
+        "user_history"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "exclude_read_authors",
+      "family": "cross_source",
+      "scope": "cross_source",
+      "sources": [
+        "user_history",
+        "structured_catalog"
+      ],
+      "cross_source": true,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "target_size",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "context_policy"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_per_author",
+      "family": "count",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_per_genre",
+      "family": "diversity",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_distinct_genres",
+      "family": "diversity",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_long_tail_items",
+      "family": "long_tail",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "min_total_ratings",
+      "family": "budget",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    },
+    {
+      "predicate": "max_total_ratings",
+      "family": "budget",
+      "scope": "set_level",
+      "sources": [
+        "structured_catalog"
+      ],
+      "cross_source": false,
+      "hardness": "hard"
+    }
+  ],
+  "required_sources": [
+    "context_policy",
+    "semantic_metadata",
+    "structured_catalog",
+    "user_history"
+  ],
+  "num_sources": 4,
+  "num_cross_source_joins": 1,
+  "num_set_level_constraints": 4,
+  "soft_preferences": [],
+  "future_items": [
+    "275583",
+    "1199515",
+    "10896899",
+    "164532",
+    "4702604"
+  ],
+  "future_pos_candidate_coverage": 0.8,
+  "constraint_compatible_future": 0.8,
+  "candidate_buckets": {
+    "exact_one_violation": [
+      "1214830",
+      "319975",
+      "18222771",
+      "407446",
+      "708549",
+      "4588267",
+      "1259591",
+      "6297983",
+      "6398262",
+      "14891547",
+      "17352071",
+      "1065303",
+      "22402972",
+      "6555678",
+      "1215868",
+      "934679",
+      "28695422",
+      "427941",
+      "532752",
+      "22237004",
+      "17495",
+      "1215867",
+      "30011024",
+      "6270527",
+      "91247",
+      "301898",
+      "910352",
+      "17679397",
+      "909257",
+      "25903764",
+      "1776811",
+      "977311",
+      "2921082",
+      "24149",
+      "18484340",
+      "1024465",
+      "110611",
+      "6470217",
+      "17349203",
+      "3832085",
+      "1251411",
+      "1615942",
+      "218955",
+      "6233917",
+      "13423822",
+      "10306597",
+      "18693372",
+      "8618139",
+      "80672",
+      "594970",
+      "25310627",
+      "11449531",
+      "1072320",
+      "7559353",
+      "10928055",
+      "1142856",
+      "12092375",
+      "1093794",
+      "2131304",
+      "871884",
+      "2039665",
+      "12875180",
+      "3005538",
+      "4895263",
+      "6687",
+      "352284",
+      "512447",
+      "1814921",
+      "5996008",
+      "17910570",
+      "20816686",
+      "17059766",
+      "138053",
+      "8442802",
+      "8425112",
+      "1187597",
+      "12741006",
+      "375912",
+      "789344",
+      "2127901",
+      "208146",
+      "6717858",
+      "816633",
+      "30119"
+    ],
+    "multi_violation": [
+      "7982114",
+      "6578293",
+      "2573173",
+      "831453",
+      "171364",
+      "1418834",
+      "3238300",
+      "8167179",
+      "17185705",
+      "22892956",
+      "378165",
+      "6488483",
+      "15794192",
+      "18631568",
+      "13633057",
+      "24896693",
+      "3879134",
+      "5055321",
+      "12669529",
+      "11977658",
+      "41667",
+      "1898914",
+      "23356449",
+      "783575",
+      "909256",
+      "31983",
+      "331692",
+      "2257365",
+      "106586",
+      "2283146",
+      "28204534",
+      "743104",
+      "2216460",
+      "1809465",
+      "141613",
+      "24611612",
+      "7187941",
+      "693473",
+      "137110",
+      "282271",
+      "907727",
+      "364949",
+      "83346",
+      "945817",
+      "7879834",
+      "16792",
+      "7898",
+      "6908180",
+      "22747809",
+      "2864473",
+      "21411978",
+      "1680505",
+      "20962284",
+      "125583",
+      "11702228",
+      "2679470",
+      "11349230",
+      "2859449",
+      "23624424",
+      "570550",
+      "22992",
+      "286131",
+      "7004138",
+      "15797746",
+      "5948950",
+      "3264872",
+      "18688354",
+      "6662759",
+      "3293821",
+      "25412707",
+      "15997",
+      "9049521",
+      "130240",
+      "3332183",
+      "19545061",
+      "171094",
+      "24483460",
+      "3307254",
+      "87426",
+      "23901106",
+      "7958922",
+      "630545",
+      "845526",
+      "2057079",
+      "12338324",
+      "3768830",
+      "98411",
+      "6295",
+      "3583221",
+      "54299",
+      "6394174",
+      "10194967",
+      "104602",
+      "3528038",
+      "2391033",
+      "21513745",
+      "10889279",
+      "2112927",
+      "6684215",
+      "181397",
+      "364952",
+      "21532163",
+      "2317053",
+      "1621563",
+      "6215832",
+      "22344",
+      "2254246",
+      "1788118",
+      "16043156",
+      "17198179",
+      "3163377",
+      "13172470",
+      "3101374",
+      "2726742",
+      "591402",
+      "15984307",
+      "4589025",
+      "8697402",
+      "11471178",
+      "984125",
+      "12471274",
+      "9270547",
+      "642460",
+      "1807231",
+      "12556680",
+      "769869",
+      "6539716",
+      "6172281",
+      "19547997"
+    ],
+    "valid_distractor": [
+      "8343683",
+      "657446",
+      "2319633",
+      "858719",
+      "16160632",
+      "11329288",
+      "42460",
+      "862908",
+      "122125",
+      "761190",
+      "1292647",
+      "18795912",
+      "99791",
+      "189182",
+      "6540773",
+      "13269843",
+      "3184990"
+    ]
+  },
+  "set_pressure": {
+    "trials": 64,
+    "item_valid_candidates": 37,
+    "set_blind_failure_rate": 1.0,
+    "binding_family_rates": {
+      "budget": 0.9844,
+      "count": 0.0,
+      "cross_source": 0.0,
+      "diversity": 0.9688,
+      "long_tail": 1.0
+    }
+  },
+  "build_version": 2,
+  "build_fingerprint": "f7ae2e8b0e8729b21624dc812fabe1992a0cbd30a5b1dbf156205477e9d43ec5"
+}

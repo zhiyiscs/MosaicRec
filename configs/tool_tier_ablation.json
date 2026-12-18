@@ -1,0 +1,47 @@
+{
+  "suite": "tool_tier_ablation",
+  "split_dir": "data/goodreads",
+  "data_root": "../AgentRecBench-data",
+  "partition": "dev",
+  "limit": 30,
+  "k_values": [5, 10],
+  "runs": [
+    {
+      "name": "solver-oracle",
+      "agent": "solver"
+    },
+    {
+      "name": "gpt4o-basic",
+      "agent": "llm",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tool_tier": "basic",
+      "max_steps": 10,
+      "parser_max_steps": 16,
+      "max_tokens": 1200
+    },
+    {
+      "name": "gpt4o-standard",
+      "agent": "llm",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tool_tier": "standard",
+      "max_steps": 10,
+      "parser_max_steps": 16,
+      "max_tokens": 1200
+    },
+    {
+      "name": "gpt4o-oracle",
+      "agent": "llm",
+      "backend": "openai",
+      "model": "gpt-4o-2024-11-20",
+      "api_key_env": "OPENAI_API_KEY",
+      "tool_tier": "oracle",
+      "max_steps": 10,
+      "parser_max_steps": 16,
+      "max_tokens": 1200
+    }
+  ]
+}

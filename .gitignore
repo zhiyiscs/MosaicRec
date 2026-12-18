@@ -1,0 +1,38 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+
+# The frozen benchmark splits are checked in: they are the artifact of record,
+# and the Goodreads one predates the determinism fix and cannot be rebuilt.
+# A trailing-slash rule would stop git descending into data/, so the two split
+# directories have to be re-included from an entry that matches their siblings.
+data/*
+!data/goodreads/
+!data/amazon/
+# The construction stress splits (difficulty probes) are small and back a
+# figure, so they are kept too.
+!data/probe_hard/
+!data/probe_tension/
+!data/probe_bigk/
+!data/probe_tightpool/
+!data/probe_budget/
+
+# Sweep outputs and run logs are reproduced by re-running the suites.
+results/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store

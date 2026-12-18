@@ -1,0 +1,23 @@
+{
+  "suite": "sol_pilot100",
+  "split_dir": "data/goodreads",
+  "partition": "test",
+  "limit": 100,
+  "k_values": [5, 10],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "predicted-spec__solver",
+      "agent": "hybrid",
+      "backend": "openai",
+      "model": "gpt-5.6-sol",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 4000,
+      "temperature": 0.0
+    }
+  ]
+}

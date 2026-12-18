@@ -1,0 +1,123 @@
+[
+  {
+    "domain": "goodreads",
+    "models": [
+      "GPT-4o",
+      "GPT-4o-mini",
+      "GPT-5.6-sol",
+      "Gemma 4 31B",
+      "Qwen3-32B"
+    ],
+    "tasks": 900,
+    "consensus_threshold": 4,
+    "sound_count_distribution": {
+      "0": 86,
+      "1": 85,
+      "2": 127,
+      "3": 171,
+      "4": 242,
+      "5": 189
+    },
+    "all_unsound_tasks": 86,
+    "all_unsound_rate": 0.09555555555555556,
+    "tasks_with_enough_voters": 33,
+    "consensus_unsatisfiable": 24,
+    "consensus_misreads": 27,
+    "consensus_misread_rate": 0.03,
+    "consensus_predicates": {
+      "include_genres": 20,
+      "include_shelves": 2,
+      "require_history_shelves": 2,
+      "exclude_read_authors": 1,
+      "exclude_history_genres": 1,
+      "exclude_genres": 1
+    },
+    "null_mean": 6.026,
+    "null_95_ci": [
+      2,
+      10
+    ],
+    "p_value": 0.0001999600079984003,
+    "candidate_tasks": [
+      "mosaicrec_goodreads_28",
+      "mosaicrec_goodreads_96",
+      "mosaicrec_goodreads_110",
+      "mosaicrec_goodreads_121",
+      "mosaicrec_goodreads_169",
+      "mosaicrec_goodreads_170",
+      "mosaicrec_goodreads_186",
+      "mosaicrec_goodreads_294",
+      "mosaicrec_goodreads_315",
+      "mosaicrec_goodreads_350",
+      "mosaicrec_goodreads_356",
+      "mosaicrec_goodreads_405",
+      "mosaicrec_goodreads_452",
+      "mosaicrec_goodreads_506",
+      "mosaicrec_goodreads_515",
+      "mosaicrec_goodreads_544",
+      "mosaicrec_goodreads_582",
+      "mosaicrec_goodreads_649",
+      "mosaicrec_goodreads_698",
+      "mosaicrec_goodreads_725",
+      "mosaicrec_goodreads_762",
+      "mosaicrec_goodreads_820",
+      "mosaicrec_goodreads_860",
+      "mosaicrec_goodreads_928",
+      "mosaicrec_goodreads_933",
+      "mosaicrec_goodreads_954",
+      "mosaicrec_goodreads_967"
+    ]
+  },
+  {
+    "domain": "amazon",
+    "models": [
+      "GPT-4o",
+      "GPT-4o-mini",
+      "GPT-5.6-sol",
+      "Gemma 4 31B",
+      "Qwen3-32B"
+    ],
+    "tasks": 900,
+    "consensus_threshold": 4,
+    "sound_count_distribution": {
+      "0": 116,
+      "1": 28,
+      "2": 78,
+      "3": 143,
+      "4": 263,
+      "5": 272
+    },
+    "all_unsound_tasks": 116,
+    "all_unsound_rate": 0.1288888888888889,
+    "tasks_with_enough_voters": 15,
+    "consensus_unsatisfiable": 38,
+    "consensus_misreads": 15,
+    "consensus_misread_rate": 0.016666666666666666,
+    "consensus_predicates": {
+      "include_genres": 15
+    },
+    "null_mean": 10.3158,
+    "null_95_ci": [
+      7,
+      13
+    ],
+    "p_value": 0.001999600079984003,
+    "candidate_tasks": [
+      "mosaicrec_amazon_104",
+      "mosaicrec_amazon_128",
+      "mosaicrec_amazon_180",
+      "mosaicrec_amazon_222",
+      "mosaicrec_amazon_347",
+      "mosaicrec_amazon_487",
+      "mosaicrec_amazon_494",
+      "mosaicrec_amazon_505",
+      "mosaicrec_amazon_758",
+      "mosaicrec_amazon_794",
+      "mosaicrec_amazon_850",
+      "mosaicrec_amazon_855",
+      "mosaicrec_amazon_869",
+      "mosaicrec_amazon_976",
+      "mosaicrec_amazon_989"
+    ]
+  }
+]

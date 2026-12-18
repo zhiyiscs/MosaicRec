@@ -1,0 +1,27 @@
+{
+  "suite": "amazon_qwen3_32b_tracks_test900",
+  "split_dir": "data/amazon",
+  "partition": "test",
+  "limit": null,
+  "k_values": [
+    5,
+    10
+  ],
+  "open_size": false,
+  "runs": [
+    {
+      "name": "qwen3-32b__predicted-spec__llm",
+      "agent": "llm",
+      "backend": "openai",
+      "model": "Qwen3-32B",
+      "base_url": "http://127.0.0.1:8000/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "tools": "full",
+      "tool_tier": "standard",
+      "max_steps": 12,
+      "parser_max_steps": 16,
+      "max_tokens": 4000,
+      "temperature": 0.0
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "written_tasks": 60,
+  "users_seen": 1465,
+  "elapsed_sec": 26.4,
+  "constraint_family_counts": {
+    "preference": 60,
+    "count": 60,
+    "temporal": 60,
+    "keyword": 44,
+    "cross_source": 43,
+    "diversity": 31,
+    "long_tail": 58,
+    "interest": 15
+  },
+  "query_mode_counts": {
+    "count:stated_exact": 51,
+    "count:stated_fuzzy": 9,
+    "cross_source:inferred": 14,
+    "cross_source:stated_exact": 29,
+    "diversity:stated_exact": 31,
+    "interest:stated_exact": 15,
+    "keyword:stated_exact": 44,
+    "long_tail:stated_exact": 58,
+    "preference:inferred": 23,
+    "preference:stated_exact": 37,
+    "temporal:stated_exact": 25,
+    "temporal:stated_fuzzy": 35
+  },
+  "positive_set_size_distribution": {
+    "20": 60
+  },
+  "candidate_bucket_counts": {
+    "exact_one_violation": 2313,
+    "multi_violation": 3010,
+    "valid_distractor": 677
+  },
+  "mean_set_blind_failure_rate": 0.9148,
+  "build_version": 2,
+  "build_fingerprint": "976a0940661ef946cb99a8a665b8f1edfa35556f65a6b9c531955faf495a7085",
+  "build_config": {
+    "build_version": 2,
+    "seed": 41,
+    "source": "goodreads",
+    "family_scope": "core",
+    "num_tasks": 60,
+    "min_hist": 20,
+    "max_history_size": 100,
+    "future_frac": 0.3,
+    "min_positives": 4,
+    "max_positives": 8,
+    "min_pos_stars": 4.0,
+    "witness_size": 20,
+    "pool_size": 120,
+    "set_pressure_threshold": 0.5,
+    "set_pressure_trials": 64,
+    "family_probs": {
+      "cross_source": 0.5,
+      "diversity": 0.5,
+      "explore_exploit": 0.0,
+      "long_tail": 1.0,
+      "min_new_authors": 0.3,
+      "novelty": 0.0,
+      "reawaken": 0.0
+    },
+    "long_tail_percentile": 30
+  },
+  "out_dir": "data/probe_tightpool"
+}
